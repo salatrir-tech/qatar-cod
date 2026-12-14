@@ -15,6 +15,17 @@
 <link rel="alternate" hreflang="tl" href="https://qatar.knownhouses.com/tl/">
 <link rel="alternate" hreflang="x-default" href="https://qatar.knownhouses.com/en/">
 <link rel="canonical" href="https://qatar.knownhouses.com/tl/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Souq Qatar">
+<meta property="og:locale" content="tl">
+<meta property="og:title" content="Mga alok sa Qatar — bayad sa paghahatid">
+<meta property="og:description" content="Pumili ng produkto at mag-order. Babayaran mo nang cash ang naghahatid kapag dumating ang order. Walang kailangang card o online na bayad.">
+<meta property="og:url" content="https://qatar.knownhouses.com/tl/">
+<meta property="og:image" content="https://cdn.youcan.shop/stores/c21f969b5f03d33d43e04f8f136e7682/others/iiZGeY9UQikr6rFoi0rE1nxzUlUDXU5BoyXRzYTU.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mga alok sa Qatar — bayad sa paghahatid">
+<meta name="twitter:description" content="Pumili ng produkto at mag-order. Babayaran mo nang cash ang naghahatid kapag dumating ang order. Walang kailangang card o online na bayad.">
+<meta name="twitter:image" content="https://cdn.youcan.shop/stores/c21f969b5f03d33d43e04f8f136e7682/others/iiZGeY9UQikr6rFoi0rE1nxzUlUDXU5BoyXRzYTU.png">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -124,7 +135,39 @@
     <h2>May tanong?</h2>
     <a href="https://wa.me/212602321305" rel="noopener">Mag-message sa WhatsApp</a>
   </section>
+  <div class="share" lang="tl">
+  <span class="lbl">Ibahagi ang pahinang ito</span>
+  <a href="https://wa.me/?text=Mga%20alok%20sa%20Qatar%20%E2%80%94%20bayad%20sa%20paghahatid%20https%3A%2F%2Fqatar.knownhouses.com%2Ftl%2F" target="_blank" rel="noopener nofollow">WhatsApp</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fqatar.knownhouses.com%2Ftl%2F" target="_blank" rel="noopener nofollow">Facebook</a>
+  <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fqatar.knownhouses.com%2Ftl%2F&amp;text=Mga%20alok%20sa%20Qatar%20%E2%80%94%20bayad%20sa%20paghahatid" target="_blank" rel="noopener nofollow">X</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fqatar.knownhouses.com%2Ftl%2F&amp;text=Mga%20alok%20sa%20Qatar%20%E2%80%94%20bayad%20sa%20paghahatid" target="_blank" rel="noopener nofollow">Telegram</a>
+  <button type="button" data-copy="https://qatar.knownhouses.com/tl/">Kopyahin ang link</button>
+  <span class="copied" hidden>Nakopya ang link</span>
+</div>
   <footer>Presyo sa Qatari riyal. Hatid sa loob ng Qatar lamang.<br><a href="guides/">Mga gabay</a></footer>
 </main>
+<script>
+(function(){
+  function fallback(t){
+    var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');
+    a.style.position='absolute';a.style.left='-9999px';document.body.appendChild(a);
+    a.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(a);
+  }
+  function copy(t,done){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(t).then(done,function(){fallback(t);done()});
+    } else {fallback(t);done();}
+  }
+  document.querySelectorAll('button[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var box=b.closest('.share');
+      copy(b.getAttribute('data-copy'),function(){
+        var s=box.querySelector('.copied');
+        if(s){s.hidden=false;setTimeout(function(){s.hidden=true},2500);}
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
