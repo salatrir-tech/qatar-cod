@@ -1,3 +1,4 @@
+
 :root{
   --ink:#12212b; --muted:#5a6b76; --line:#e3e8ec; --card:#ffffff;
   --bg:#f6f8f9; --accent:#0f6b5c; --accent-ink:#ffffff; --price:#12212b;
@@ -37,3 +38,29 @@ h1{font-size:30px;line-height:1.25;margin:0 0 10px}
 .contact h2{margin:0;font-size:18px}
 .contact a{background:#fff;color:#0b2b33;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:10px}
 footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
+.card .more{font-size:14px;font-weight:600;text-decoration:none;color:var(--accent);margin:0}
+
+.share{margin:26px 0 8px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  border-top:1px solid var(--line);padding-top:16px}
+.share .lbl{color:var(--muted);font-size:14px;font-weight:600;margin-inline-end:4px}
+.share a,.share button{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:14.5px;
+  text-decoration:none;background:#fff;color:var(--ink);border:1px solid var(--line);
+  padding:8px 13px;border-radius:999px;cursor:pointer}
+.share a:hover,.share button:hover{border-color:#b9c6cc}
+.share .copied{color:var(--accent);font-size:14px}
+
+.article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px 22px 10px;margin:22px 0 0}
+.article h1{font-size:29px;margin:0 0 12px}
+.article h2{font-size:21px;margin:26px 0 8px}
+.article h3{font-size:17px;margin:18px 0 4px}
+.article p{margin:0 0 12px}
+.article ul,.article ol{margin:0 0 12px;padding-inline-start:22px}
+.article li{margin:0 0 6px}
+.article .lead{color:var(--muted);font-size:18px}
+.article .priceline{font-weight:700;color:var(--accent);margin:6px 0 4px}
+.article .desc{background:#f8faf9;border:1px solid var(--line);border-radius:12px;padding:14px 16px 2px;margin:18px 0 6px}
+.article .desc p{font-size:16px}
+.article a{color:var(--accent)}
+.rel{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px;padding:0;list-style:none}
+.rel li{margin:0}
+.rel a{display:inline-block;background:#f2f7f5;border:1px solid #d9e6e1;border-radius:999px;padding:8px 14px;text-decoration:none}
