@@ -1,0 +1,39 @@
+:root{
+  --ink:#12212b; --muted:#5a6b76; --line:#e3e8ec; --card:#ffffff;
+  --bg:#f6f8f9; --accent:#0f6b5c; --accent-ink:#ffffff; --price:#12212b;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Arabic","Noto Sans Devanagari","Noto Sans Bengali","Noto Sans Malayalam",Arial,sans-serif;
+  line-height:1.55;font-size:17px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+header.top{background:#0b2b33;color:#fff;padding:14px 0}
+.top .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:700;letter-spacing:.2px}
+.langs{display:flex;flex-wrap:wrap;gap:6px}
+.langs a{color:#d7e6e3;text-decoration:none;font-size:14px;padding:4px 9px;border-radius:999px;border:1px solid rgba(255,255,255,.22)}
+.langs a[aria-current="true"]{background:#fff;color:#0b2b33;border-color:#fff;font-weight:600}
+.hero{padding:34px 0 10px}
+h1{font-size:30px;line-height:1.25;margin:0 0 10px}
+.intro{color:var(--muted);max-width:62ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:22px 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;background:#fff;display:block}
+.card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h2{font-size:17px;margin:0;line-height:1.3}
+.card p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.price{font-weight:700;font-size:19px;color:var(--price)}
+.price small{font-weight:500;color:var(--muted);font-size:13px;margin-inline-start:4px}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--accent);color:var(--accent-ink);
+  padding:11px 14px;border-radius:10px;font-weight:600;font-size:15px}
+.btn.pending{background:#eef1f2;color:#8794a0;cursor:default}
+.how{margin:26px 0 8px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 18px 6px}
+.how h2{font-size:19px;margin:0 0 10px}
+.how ol{margin:0;padding-inline-start:20px;color:var(--muted)}
+.how li{margin:0 0 8px}
+.contact{margin:22px 0 0;padding:18px;border-radius:14px;background:#0b2b33;color:#fff;
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.contact h2{margin:0;font-size:18px}
+.contact a{background:#fff;color:#0b2b33;text-decoration:none;font-weight:600;padding:10px 16px;border-radius:10px}
+footer{padding:24px 0 40px;color:var(--muted);font-size:14px}
